@@ -1,0 +1,296 @@
+/* Minecraft-style fonts */
+@import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+
+:root {
+    --mc-green: #5a8f3c;
+    --mc-dark-green: #3d6b2a;
+    --mc-brown: #8b7355;
+    --mc-dark-brown: #5c4a37;
+    --mc-stone: #7a7a7a;
+    --mc-dark-stone: #4a4a4a;
+    --mc-dirt: #6b5344;
+    --mc-sky: #87ceeb;
+    --mc-text: #ffffff;
+    --mc-text-shadow: #3f3f3f;
+    --mc-gold: #ffaa00;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'VT323', monospace;
+    background-color: var(--mc-dirt);
+    background-image: 
+        repeating-linear-gradient(
+            0deg,
+            transparent,
+            transparent 4px,
+            rgba(0,0,0,0.1) 4px,
+            rgba(0,0,0,0.1) 8px
+        ),
+        repeating-linear-gradient(
+            90deg,
+            transparent,
+            transparent 4px,
+            rgba(0,0,0,0.1) 4px,
+            rgba(0,0,0,0.1) 8px
+        );
+    color: var(--mc-text);
+    min-height: 100vh;
+    font-size: 18px;
+    line-height: 1.4;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: var(--mc-dark-stone);
+    border: 4px solid var(--mc-stone);
+    margin-bottom: 30px;
+    image-rendering: pixelated;
+}
+
+.title {
+    font-size: 3rem;
+    color: var(--mc-gold);
+    text-shadow: 4px 4px 0 var(--mc-text-shadow);
+    letter-spacing: 2px;
+}
+
+.subtitle {
+    font-size: 1.5rem;
+    color: var(--mc-green);
+    margin-top: 10px;
+}
+
+.back-link {
+    display: inline-block;
+    color: var(--mc-gold);
+    text-decoration: none;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    padding: 8px 16px;
+    background-color: var(--mc-dark-brown);
+    border: 3px solid var(--mc-brown);
+}
+
+.back-link:hover {
+    background-color: var(--mc-brown);
+}
+
+/* Main content */
+main {
+    background-color: rgba(0, 0, 0, 0.3);
+    padding: 30px;
+    border: 4px solid var(--mc-stone);
+}
+
+/* Sections */
+section {
+    margin-bottom: 30px;
+}
+
+section h2 {
+    font-size: 2rem;
+    color: var(--mc-gold);
+    text-shadow: 3px 3px 0 var(--mc-text-shadow);
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid var(--mc-stone);
+}
+
+.stone-block {
+    background-color: var(--mc-dark-stone);
+    border: 3px solid var(--mc-stone);
+    padding: 20px;
+}
+
+.stone-block h2 {
+    border-bottom: none;
+    padding-bottom: 0;
+    margin-bottom: 10px;
+}
+
+/* Version grid */
+.version-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 15px;
+}
+
+.version-item {
+    background-color: var(--mc-dark-green);
+    border: 3px solid var(--mc-green);
+    padding: 15px 10px;
+    text-align: center;
+    text-decoration: none;
+    color: var(--mc-text);
+    font-size: 1.2rem;
+    transition: transform 0.1s;
+}
+
+.version-item:hover {
+    background-color: var(--mc-green);
+    transform: scale(1.05);
+}
+
+/* Version navigation */
+.version-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    padding: 15px;
+    background-color: var(--mc-dark-stone);
+    border: 3px solid var(--mc-stone);
+}
+
+.bottom-nav {
+    margin-top: 30px;
+    margin-bottom: 0;
+}
+
+.nav-btn {
+    background-color: var(--mc-dark-green);
+    border: 3px solid var(--mc-green);
+    padding: 10px 20px;
+    color: var(--mc-text);
+    text-decoration: none;
+    font-family: 'VT323', monospace;
+    font-size: 1.1rem;
+}
+
+.nav-btn:hover:not(.disabled) {
+    background-color: var(--mc-green);
+}
+
+.nav-btn.disabled {
+    background-color: var(--mc-dark-stone);
+    border-color: var(--mc-stone);
+    color: #666;
+    pointer-events: none;
+}
+
+.current-version {
+    font-size: 1.5rem;
+    color: var(--mc-gold);
+}
+
+/* Version content */
+.version-content {
+    background-color: var(--mc-dark-stone);
+    border: 3px solid var(--mc-stone);
+    padding: 30px;
+}
+
+.version-content h1 {
+    color: var(--mc-gold);
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    text-shadow: 3px 3px 0 var(--mc-text-shadow);
+}
+
+.version-content h2 {
+    color: var(--mc-green);
+    font-size: 1.8rem;
+    margin: 25px 0 15px 0;
+    border-bottom: 2px solid var(--mc-stone);
+    padding-bottom: 8px;
+}
+
+.version-content h3 {
+    color: var(--mc-gold);
+    font-size: 1.4rem;
+    margin: 20px 0 10px 0;
+}
+
+.version-content p {
+    margin-bottom: 15px;
+}
+
+.version-content ul, .version-content ol {
+    margin-left: 25px;
+    margin-bottom: 15px;
+}
+
+.version-content li {
+    margin-bottom: 8px;
+}
+
+.version-content img {
+    max-width: 100%;
+    height: auto;
+    border: 3px solid var(--mc-stone);
+    margin: 15px 0;
+    image-rendering: pixelated;
+}
+
+.version-content code {
+    background-color: rgba(0, 0, 0, 0.4);
+    padding: 2px 6px;
+    font-family: 'VT323', monospace;
+}
+
+.version-content pre {
+    background-color: rgba(0, 0, 0, 0.4);
+    padding: 15px;
+    overflow-x: auto;
+    margin: 15px 0;
+    border: 2px solid var(--mc-stone);
+}
+
+/* Loading state */
+.loading {
+    text-align: center;
+    color: var(--mc-stone);
+    font-size: 1.2rem;
+    padding: 20px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 30px;
+    margin-top: 30px;
+    background-color: var(--mc-dark-stone);
+    border: 4px solid var(--mc-stone);
+}
+
+.disclaimer {
+    font-size: 0.9rem;
+    color: var(--mc-stone);
+    margin-top: 10px;
+}
+
+/* Category sections */
+.category-section {
+    margin-bottom: 30px;
+}
+
+.category-title {
+    font-size: 1.6rem;
+    color: var(--mc-green);
+    text-shadow: 2px 2px 0 var(--mc-text-shadow);
+    margin-bottom: 15px;
+    padding: 10px;
+    background-color: var(--mc-dark-stone);
+    border: 3px solid var(--mc-stone);
+}
+
+/* No versions message */
+.no-versions {
+    text-align: center;
+    color: var(--mc-stone);
+    padding: 30px;
+}

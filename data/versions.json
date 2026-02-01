@@ -1,0 +1,36 @@
+{
+    "categories": [
+        {
+            "id": "cave-game",
+            "name": "Cave Game Era",
+            "versions": [
+                {
+                    "id": "rd-131648",
+                    "previous": "unknown",
+                    "next": "rd-131655"
+                },
+                {
+                    "id": "rd-131655",
+                    "previous": "rd-131648",
+                    "next": "unknown"
+                }
+            ]
+        },
+        {
+            "id": "pre-classic",
+            "name": "Pre-classic",
+            "versions": [
+                {
+                    "id": "rd-132211",
+                    "previous": "unknown",
+                    "next": "rd-132328"
+                },
+                {
+                    "id": "rd-132328",
+                    "previous": "rd-132211",
+                    "next": null
+                }
+            ]
+        }
+    ]
+}
